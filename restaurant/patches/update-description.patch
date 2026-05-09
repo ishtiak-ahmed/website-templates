@@ -1,0 +1,11 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -91,7 +91,7 @@
+             <div class="container">
+                 <h1 class="fade-in-up">Experience Gastronomic Comfort</h1>
+-                <h3 class="fade-in-up delay-1">Where Every Dish Tells a Story of Genuine Hospitality</h3>
++                <h3 class="fade-in-up delay-1">Crafted flavors, warm moments, and unforgettable dining experiences</h3>
+                 <div class="hero-ctas fade-in-up delay-2">
+                     <a href="#reservations" class="button button-primary">Make a Reservation</a>
+                     <a href="#menu-preview" class="button button-secondary">Explore Our Menu</a>

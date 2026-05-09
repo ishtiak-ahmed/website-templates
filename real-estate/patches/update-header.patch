@@ -1,0 +1,9 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -47,7 +47,7 @@
+             <div class="hero-content container">
+-                <h1 class="hero-headline">Find Your Dream Home</h1>
++                <h1 class="hero-headline">Discover Your Perfect Property</h1>
+                 <p class="hero-sub-headline">Discover luxury properties in the most desirable locations</p>
+                 <div class="hero-buttons">

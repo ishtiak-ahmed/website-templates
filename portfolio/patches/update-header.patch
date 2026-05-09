@@ -1,0 +1,13 @@
+diff --git a/src/index.html b/src/index.html
+--- a/src/index.html
++++ b/src/index.html
+@@ -56,7 +56,7 @@
+     <section class="hero" id="home">
+         <div class="hero-container">
+             <div class="hero-content">
+-                 <h1>Full-Stack Developer & Digital Architect</h1>
++                 <h1>Full-Stack Developer & System Designer</h1>
+                 <p>Crafting elegant solutions to complex problems. Specializing in modern web technologies, responsive design, and scalable applications that drive business growth.</p>
+                 <div class="hero-cta">
+                     <button class="btn-primary">View My Work</button>
+                     <button class="btn-secondary">Download Resume</button>

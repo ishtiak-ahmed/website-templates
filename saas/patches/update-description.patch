@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -79,7 +79,7 @@
+             <div class="container hero-grid">
+                 <div class="hero-content animate-up">
+                     <h1>Work in Harmony. <span class="hero-gradient">Scale with Speed.</span></h1>
+-                    <p class="sub-headline">FlowSync is the invisible engine that powers high-performing teams. Remove friction, automate the mundane, and focus on what matters.</p>
++                    <p class="sub-headline">FlowSync unifies your workflow, automates repetitive tasks, and helps teams deliver with clarity and momentum.</p>
+                     <div class="cta-group">
+                         <a href="#" class="btn-primary btn-pill">Get Started Free</a>
+                         <a href="#" class="btn-secondary">

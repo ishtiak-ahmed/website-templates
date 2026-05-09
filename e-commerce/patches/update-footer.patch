@@ -1,0 +1,10 @@
+diff --git a/src/index.html b/src/index.html
+--- a/src/index.html
++++ b/src/index.html
+@@ -241,7 +241,7 @@
+         </div>
+         <div class="footer-bottom center">
+-            <p>&copy; 2024 GadgetsBD. All rights reserved.</p>
++            <p>&copy; 2024 GadgetsBD. Premium Electronics for Modern Living.</p>
+         </div>
+     </footer>

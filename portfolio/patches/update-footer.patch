@@ -1,0 +1,14 @@
+diff --git a/src/index.html b/src/index.html
+--- a/src/index.html
++++ b/src/index.html
+@@ -420,7 +420,7 @@
+     <!-- Footer -->
+     <footer class="footer">
+         <div class="container">
+             <div class="footer-content">
+-                <p>&copy; 2024 Alex Carter. All rights reserved.</p>
++                <p>&copy; 2026 Alex Carter. Built with passion and modern web technologies.</p>
+                 <div class="footer-links">
+                     <a href="#">Privacy Policy</a>
+                     <a href="#">Terms of Service</a>
+                     <a href="#">Sitemap</a>

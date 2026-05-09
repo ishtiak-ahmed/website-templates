@@ -1,0 +1,11 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -620,7 +620,7 @@
+             </div>
+             <div class="copyright text-center">
+-                <p>&copy; 2025 Golden Spoon Bistro. All rights reserved.</p>
++                <p>&copy; 2026 Golden Spoon Bistro. Crafted with passion and fresh ingredients.</p>
+             </div>
+         </div>
+     </footer>

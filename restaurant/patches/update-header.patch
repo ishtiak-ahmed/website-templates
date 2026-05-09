@@ -1,0 +1,11 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -90,7 +90,7 @@
+         <section id="hero" class="hero-section">
+             <div class="container">
+-                <h1 class="fade-in-up">Experience Gastronomic Comfort</h1>
++                <h1 class="fade-in-up">Taste Luxury, Feel Home</h1>
+                 <h3 class="fade-in-up delay-1">Where Every Dish Tells a Story of Genuine Hospitality</h3>
+                 <div class="hero-ctas fade-in-up delay-2">
+                     <a href="#reservations" class="button button-primary">Make a Reservation</a>

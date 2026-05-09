@@ -1,0 +1,16 @@
+diff --git a/styles.css b/styles.css
+--- a/styles.css
++++ b/styles.css
+@@ -1,7 +1,7 @@
+ :root {
+   --color-primary: #0EA5E9;
+   --color-primary-dark: #0369A1;
+   --color-surface-dark: #0F172A;
+   --color-surface-light: #F8FAFC;
+   --color-accent-success: #10B981;
+   --color-text-main: #1E293B;
+   --color-text-muted: #64748B;
+   --color-border: #E2E8F0;
+-  --bg-main: #FFFFFF;
++  --bg-main: #0B1220;
+   --bg-alt: #F8FAFC;

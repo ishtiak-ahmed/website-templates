@@ -1,0 +1,13 @@
+diff --git a/src/styles.css b/src/styles.css
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -110,7 +110,7 @@
+ .hero {
+     height: 500px;
+-    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+-                url('https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1400');
++    background: linear-gradient(135deg, rgba(0, 102, 255, 0.85), rgba(15, 23, 42, 0.9)), 
++                url('https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1400');
+     background-size: cover;
+     background-position: center;
+     display: flex;

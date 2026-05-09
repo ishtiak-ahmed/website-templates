@@ -1,0 +1,15 @@
+diff --git a/styles.css b/styles.css
+--- a/styles.css
++++ b/styles.css
+@@ -520,7 +520,7 @@
+ /* ============================================
+    HERO SECTION
+    ============================================ */
+ 
+ .hero {
+-    background: linear-gradient(135deg, #1a2332 0%, #1a2332 50%, rgba(0, 168, 168, 0.1) 100%);
++    background: linear-gradient(135deg, #0f172a 0%, #1a2332 55%, rgba(0, 212, 212, 0.18) 100%);
+     padding: 120px 48px;
+     position: relative;
+     overflow: hidden;
+     min-height: 100vh;
