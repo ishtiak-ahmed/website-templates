@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetsBD | Premium Electronics Store</title>
+    <!-- Inter Font for modern tech look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container flex-between">
+            <p>Free shipping on orders over ৳5000</p>
+            <div class="top-links">
+                <span id="lang-toggle" onclick="toggleLanguage()">বাংলা</span>
+                <a href="#">Track Order</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav class="container nav-grid">
+            <div class="logo">
+                <img src="https://via.placeholder.com/40x40/0066FF/FFFFFF?text=G" alt="Logo">
+                <span>Gadgets<span class="blue-text">BD</span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge">0</span>
+                </div>
+                <i class="far fa-user"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1 id="hero-title">Discover the Latest in Tech</h1>
+            <p id="hero-subtitle">Premium electronic gadgets at unbeatable prices. Free shipping across Bangladesh.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></button>
+                <button class="btn-outline">Explore Categories</button>
+            </div>
+        </div>
+        <!-- Background elements for visual flair -->
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Features Bar -->
+    <section class="features-bar container">
+        <div class="feature-item">
+            <i class="fas fa-truck"></i>
+            <div>
+                <h4>Free Shipping</h4>
+                <p>On orders over ৳5,000</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <div>
+                <h4>Genuine Products</h4>
+                <p>100% authenticity guaranteed</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-headset"></i>
+            <div>
+                <h4>24/7 Support</h4>
+                <p>Always here to help</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-undo"></i>
+            <div>
+                <h4>Easy Returns</h4>
+                <p>7-day return policy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Section -->
+    <section class="container categories-section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="cat-card"><i class="fas fa-mobile-alt"></i><p>Smartphones</p><span>42 Items</span></div>
+            <div class="cat-card"><i class="fas fa-laptop"></i><p>Laptops</p><span>18 Items</span></div>
+            <div class="cat-card"><i class="fas fa-headphones"></i><p>Accessories</p><span>122 Items</span></div>
+            <div class="cat-card"><i class="fas fa-volume-up"></i><p>Audio</p><span>32 Items</span></div>
+            <div class="cat-card"><i class="fas fa-clock"></i><p>Wearables</p><span>24 Items</span></div>
+            <div class="cat-card"><i class="fas fa-camera"></i><p>Cameras</p><span>12 Items</span></div>
+            <div class="cat-card"><i class="fas fa-gamepad"></i><p>Gaming</p><span>52 Items</span></div>
+            <div class="cat-card"><i class="fas fa-tablet-alt"></i><p>Tablets</p><span>15 Items</span></div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container products-section">
+        <div class="section-header flex-between">
+            <h2>Featured Products</h2>
+            <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="product-grid" id="featured-products">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <span class="tag bestseller">Bestseller</span>
+                    <span class="discount">-5%</span>
+                    <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400" alt="S24 Ultra">
+                </div>
+                <div class="product-info">
+                    <h3>Samsung Galaxy S24 Ultra</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        <span>(128)</span>
+                    </div>
+                    <div class="price-row flex-between">
+                        <div class="price">৳149,999 <span class="old-price">৳158,000</span></div>
+                        <button class="add-btn"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <span class="tag new">New</span>
+                    <span class="discount">-10%</span>
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400" alt="MacBook Air M3">
+                </div>
+                <div class="product-info">
+                    <h3>MacBook Air M3</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(82)</span>
+                    </div>
+                    <div class="price-row flex-between">
+                        <div class="price">৳179,999 <span class="old-price">৳199,999</span></div>
+                        <button class="add-btn"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+             <!-- Product 3 -->
+             <div class="product-card">
+                <div class="product-img">
+                    <span class="discount">-12%</span>
+                    <img src="https://images.unsplash.com/photo-1546435770-a3e426ca472b?w=400" alt="Sony Headphones">
+                </div>
+                <div class="product-info">
+                    <h3>Sony WH-1000XM5</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        <span>(402)</span>
+                    </div>
+                    <div class="price-row flex-between">
+                        <div class="price">৳39,999 <span class="old-price">৳45,000</span></div>
+                        <button class="add-btn"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+             <!-- Product 4 -->
+             <div class="product-card">
+                <div class="product-img">
+                    <span class="tag premium">Premium</span>
+                    <img src="https://images.unsplash.com/photo-1434493907317-a46b53b81882?w=400" alt="Watch Ultra">
+                </div>
+                <div class="product-info">
+                    <h3>Apple Watch Ultra 2</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(247)</span>
+                    </div>
+                    <div class="price-row flex-between">
+                        <div class="price">৳109,999</div>
+                        <button class="add-btn"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials container section">
+        <h2 class="section-title center">What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            <div class="testi-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Excellent service and genuine products. My Galaxy S24 Ultra arrived within 2 days!"</p>
+                <div class="user">
+                    <strong>Rahim Ahmed</strong>
+                    <span>Dhaka</span>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Best prices for electronics in Bangladesh. The customer support is very helpful."</p>
+                <div class="user">
+                    <strong>Fahima Khan</strong>
+                    <span>Chittagong</span>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Ordered a MacBook Air and it came with official warranty. Very trustworthy store."</p>
+                <div class="user">
+                    <strong>Kamal Hossain</strong>
+                    <span>Sylhet</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container center">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to get the latest deals and tech news</p>
+            <div class="sub-form">
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col about">
+                <div class="logo">
+                    <img src="https://via.placeholder.com/30x30/FFFFFF/0066FF?text=G" alt="Logo">
+                    <span>Gadgets<span class="blue-text">BD</span></span>
+                </div>
+                <p>Your trusted destination for premium electronic gadgets in Bangladesh. Quality products, competitive prices, and excellent customer service.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Support</h4>
+                <ul>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Return & Refund</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> gadgetsbd@abc.com</p>
+                <p><i class="fas fa-phone"></i> +880 1XXX XXXXXX</p>
+                <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                <div class="payments">
+                    <img src="https://img.icons8.com/color/48/000000/visa.png" width="30"/>
+                    <img src="https://img.icons8.com/color/48/000000/mastercard.png" width="30"/>
+                    <img src="https://img.icons8.com/color/48/000000/amex.png" width="30"/>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom center">
+            <p>&copy; 2024 GadgetsBD. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

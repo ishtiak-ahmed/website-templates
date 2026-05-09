@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Home - Luxury Real Estate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Sweet Home</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Properties</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <h1 class="hero-headline">Find Your Dream Home</h1>
+                <p class="hero-sub-headline">Discover luxury properties in the most desirable locations</p>
+                <div class="hero-buttons">
+                    <button class="hero-button primary-button">Explore Properties</button>
+                    <button class="hero-button secondary-button">Contact Us</button>
+                </div>
+                <p class="hero-value">With over 20 years of experience, we've helped thousands of families find their perfect home</p>
+            </div>
+        </section>
+
+        <!-- Featured Properties Section -->
+        <section class="featured-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Properties</h2>
+                    <p class="section-subtitle">Discover our exclusive selection of premium properties</p>
+                </div>
+                
+                <div class="filters-container">
+                    <select class="filter-dropdown">
+                        <option>Location</option>
+                        <option>Downtown</option>
+                        <option>Beachfront</option>
+                        <option>Suburbs</option>
+                        <option>Countryside</option>
+                    </select>
+                    <select class="filter-dropdown">
+                        <option>Property Type</option>
+                        <option>House</option>
+                        <option>Apartment</option>
+                        <option>Condo</option>
+                        <option>Townhouse</option>
+                    </select>
+                    <select class="filter-dropdown">
+                        <option>Price Range</option>
+                        <option>Under $300K</option>
+                        <option>$300K - $500K</option>
+                        <option>$500K - $1M</option>
+                        <option>$1M+</option>
+                    </select>
+                </div>
+                
+                <div class="property-grid">
+                    <div class="property-card">
+                        <img src="property1.jpg" alt="Modern Villa" class="property-image">
+                        <div class="property-details">
+                            <div class="property-price">$1,250,000</div>
+                            <div class="property-location">Miami Beach, FL</div>
+                            <div class="property-specs">
+                                <div class="property-spec property-beds">4 Beds</div>
+                                <div class="property-spec property-baths">3 Baths</div>
+                                <div class="property-spec property-area">2,400 sqft</div>
+                            </div>
+                            <div class="property-features">
+                                <span class="property-feature">Pool</span>
+                                <span class="property-feature">Ocean View</span>
+                                <span class="property-feature">Garage</span>
+                            </div>
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card">
+                        <img src="property2.jpg" alt="City Apartment" class="property-image">
+                        <div class="property-details">
+                            <div class="property-price">$875,000</div>
+                            <div class="property-location">New York, NY</div>
+                            <div class="property-specs">
+                                <div class="property-spec property-beds">2 Beds</div>
+                                <div class="property-spec property-baths">2 Baths</div>
+                                <div class="property-spec property-area">1,800 sqft</div>
+                            </div>
+                            <div class="property-features">
+                                <span class="property-feature">Concierge</span>
+                                <span class="property-feature">Gym</span>
+                                <span class="property-feature">Rooftop</span>
+                            </div>
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card">
+                        <img src="property3.jpg" alt="Suburban House" class="property-image">
+                        <div class="property-details">
+                            <div class="property-price">$650,000</div>
+                            <div class="property-location">Austin, TX</div>
+                            <div class="property-specs">
+                                <div class="property-spec property-beds">3 Beds</div>
+                                <div class="property-spec property-baths">2 Baths</div>
+                                <div class="property-spec property-area">2,100 sqft</div>
+                            </div>
+                            <div class="property-features">
+                                <span class="property-feature">Garden</span>
+                                <span class="property-feature">Deck</span>
+                                <span class="property-feature">Modern Kitchen</span>
+                            </div>
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="view-all-btn">View All Properties</button>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-subtitle">Comprehensive real estate solutions tailored to your needs</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon search-icon"></div>
+                        <h3 class="service-title">Property Search</h3>
+                        <p class="service-description">Find your perfect home with our advanced search tools and personalized recommendations</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon advice-icon"></div>
+                        <h3 class="service-title">Expert Advice</h3>
+                        <p class="service-description">Receive professional guidance from our experienced real estate specialists</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon analysis-icon"></div>
+                        <h3 class="service-title">Market Analysis</h3>
+                        <p class="service-description">In-depth market insights and data-driven investment recommendations</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon transaction-icon"></div>
+                        <h3 class="service-title">Transaction Support</h3>
+                        <p class="service-description">Seamless closing process with dedicated transaction management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Client Testimonials</h2>
+                    <p class="section-subtitle">Hear what our satisfied clients have to say</p>
+                </div>
+                
+                <div class="testimonials-container">
+                    <div class="testimonial active">
+                        <img src="testimonial1.jpg" alt="Client" class="testimonial-image">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-quote">"Sweet Home made our home buying experience smooth and stress-free. Their expertise and attention to detail exceeded our expectations."</p>
+                        <p class="testimonial-author">Sarah Johnson</p>
+                        <p class="testimonial-property">Miami Beach Villa</p>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <img src="testimonial2.jpg" alt="Client" class="testimonial-image">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-quote">"As a first-time buyer, I was nervous about the process. The Sweet Home team guided me every step of the way with professionalism and care."</p>
+                        <p class="testimonial-author">Michael Chen</p>
+                        <p class="testimonial-property">Downtown Condo</p>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <img src="testimonial3.jpg" alt="Client" class="testimonial-image">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-quote">"The market analysis provided by Sweet Home helped us make an informed investment decision. We've seen significant appreciation in just two years."</p>
+                        <p class="testimonial-author">Robert Williams</p>
+                        <p class="testimonial-property">Suburban Family Home</p>
+                    </div>
+                    
+                    <button class="testimonial-arrow prev">←</button>
+                    <button class="testimonial-arrow next">→</button>
+                    
+                    <div class="testimonial-nav">
+                        <div class="testimonial-dot active"></div>
+                        <div class="testimonial-dot"></div>
+                        <div class="testimonial-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Sweet Home -->
+        <section class="why-choose-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Sweet Home</h2>
+                    <p class="section-subtitle">The difference that sets us apart</p>
+                </div>
+                
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-icon-container database-icon"></div>
+                        <h3 class="why-title">Extensive Database</h3>
+                        <p class="why-description">Access to thousands of exclusive properties not listed elsewhere</p>
+                    </div>
+                    
+                    <div class="why-item">
+                        <div class="why-icon-container agents-icon"></div>
+                        <h3 class="why-title">Expert Agents</h3>
+                        <p class="why-description">Specialized professionals with deep market knowledge</p>
+                    </div>
+                    
+                    <div class="why-item">
+                        <div class="why-icon-container personal-icon"></div>
+                        <h3 class="why-title">Personalized Service</h3>
+                        <p class="why-description">Tailored solutions based on your unique needs and preferences</p>
+                    </div>
+                    
+                    <div class="why-item">
+                        <div class="why-icon-container technology-icon"></div>
+                        <h3 class="why-title">Advanced Technology</h3>
+                        <p class="why-description">Cutting-edge tools for property search and market analysis</p>
+                    </div>
+                    
+                    <div class="why-item">
+                        <div class="why-icon-container transparent-icon"></div>
+                        <h3 class="why-title">Transparent Process</h3>
+                        <p class="why-description">Clear communication and honest advice throughout your journey</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="newsletter-section">
+            <div class="newsletter-overlay"></div>
+            <div class="newsletter-container">
+                <h2 class="newsletter-headline">Stay Informed</h2>
+                <p class="newsletter-subhead">Subscribe to our newsletter for exclusive listings and market insights</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-submit">Subscribe</button>
+                </form>
+                
+                <p class="newsletter-terms">
+                    <input type="checkbox" class="newsletter-checkbox" required>
+                    I agree to the terms and conditions and privacy policy
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-column">
+                <h3>About Sweet Home</h3>
+                <p class="footer-description">Leading luxury real estate agency with over 20 years of experience in premium property markets.</p>
+                <div class="social-icons">
+                    <div class="social-icon">f</div>
+                    <div class="social-icon">in</div>
+                    <div class="social-icon">ig</div>
+                    <div class="social-icon">yt</div>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Properties</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Property Types</h3>
+                <ul>
+                    <li><a href="#">Luxury Villas</a></li>
+                    <li><a href="#">City Apartments</a></li>
+                    <li><a href="#">Beachfront Properties</a></li>
+                    <li><a href="#">Family Homes</a></li>
+                    <li><a href="#">Commercial Real Estate</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <div class="footer-contact phone">+1 (305) 123-4567</div>
+                <div class="footer-contact email">info@sweethome.com</div>
+                <div class="footer-contact location">123 Luxury Lane, Miami, FL 33139</div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p class="footer-copyright">© 2023 Sweet Home. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

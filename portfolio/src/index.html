@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter - Full-Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">AC</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <nav class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </nav>
+            <a href="#contact" class="nav-cta">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Full-Stack Developer & Digital Architect</h1>
+                <p>Crafting elegant solutions to complex problems. Specializing in modern web technologies, responsive design, and scalable applications that drive business growth.</p>
+                <div class="hero-cta">
+                    <button class="btn-primary">View My Work</button>
+                    <button class="btn-secondary">Download Resume</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #00a8a8, #d4a574); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: 600;">Portfolio Image</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="section-featured" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p>A selection of recent work showcasing my expertise in full-stack development, UI/UX design, and digital innovation.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="card-project">
+                    <div class="card-project-image" style="background: linear-gradient(135deg, #00a8a8, #00d4d4);"></div>
+                    <div class="card-project-content">
+                        <span class="card-project-tag">Web Development</span>
+                        <h3 class="card-project-title">E-Commerce Platform</h3>
+                        <p class="card-project-description">Built a scalable e-commerce platform with React, Node.js, and MongoDB. Implemented real-time inventory management and payment processing.</p>
+                        <a href="#" class="card-project-link">View Case Study →</a>
+                    </div>
+                </div>
+                <div class="card-project">
+                    <div class="card-project-image" style="background: linear-gradient(135deg, #d4a574, #1a2332);"></div>
+                    <div class="card-project-content">
+                        <span class="card-project-tag">UI/UX Design</span>
+                        <h3 class="card-project-title">SaaS Dashboard</h3>
+                        <p class="card-project-description">Designed and developed a comprehensive analytics dashboard with interactive charts, real-time data visualization, and custom reporting tools.</p>
+                        <a href="#" class="card-project-link">View Case Study →</a>
+                    </div>
+                </div>
+                <div class="card-project">
+                    <div class="card-project-image" style="background: linear-gradient(135deg, #00d4d4, #d4a574);"></div>
+                    <div class="card-project-content">
+                        <span class="card-project-tag">Mobile App</span>
+                        <h3 class="card-project-title">Fitness Tracking App</h3>
+                        <p class="card-project-description">Created a cross-platform mobile application with React Native featuring workout tracking, social features, and AI-powered recommendations.</p>
+                        <a href="#" class="card-project-link">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Competencies Section -->
+    <section class="section-competencies">
+        <div class="container">
+            <div class="section-header">
+                <h2>Core Competencies</h2>
+                <p>Expertise across the full development stack with a focus on modern technologies and best practices.</p>
+            </div>
+            <div class="competencies-grid">
+                <div class="competency-card">
+                    <div class="competency-icon">⚛️</div>
+                    <h3>Frontend Development</h3>
+                    <p>React, Vue.js, TypeScript, Tailwind CSS, responsive design, and modern UI frameworks for exceptional user experiences.</p>
+                </div>
+                <div class="competency-card">
+                    <div class="competency-icon">🔧</div>
+                    <h3>Backend Development</h3>
+                    <p>Node.js, Python, Express, Django, RESTful APIs, microservices architecture, and database design.</p>
+                </div>
+                <div class="competency-card">
+                    <div class="competency-icon">🗄️</div>
+                    <h3>Database Design</h3>
+                    <p>MongoDB, PostgreSQL, MySQL, Redis, data modeling, optimization, and scalable database architecture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">8+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-testimonials">
+        <div class="container">
+            <div class="section-header section-header-light">
+                <h2>Client Testimonials</h2>
+                <p>What clients and partners say about working with me.</p>
+            </div>
+            <div class="testimonials-carousel">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-quote">"Jason's expertise in full-stack development transformed our entire platform. His attention to detail and problem-solving skills are exceptional."</div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #00a8a8, #00d4d4);"></div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-quote">"Working with Jason was a game-changer. He delivered our project on time and exceeded our expectations in every way."</div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #d4a574, #1a2332);"></div>
+                        <div class="testimonial-info">
+                            <h4>Michael Chen</h4>
+                            <p>Product Manager, Digital Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-quote">"Jason's ability to bridge design and development is remarkable. He creates solutions that are both beautiful and functional."</div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar" style="background: linear-gradient(135deg, #00d4d4, #d4a574);"></div>
+                        <div class="testimonial-info">
+                            <h4>Emma Williams</h4>
+                            <p>Design Director, Creative Agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <div class="carousel-dot active" data-slide="0"></div>
+                <div class="carousel-dot" data-slide="1"></div>
+                <div class="carousel-dot" data-slide="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Services</h2>
+                <p>Comprehensive solutions tailored to your business needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="card-service">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Custom web applications built with modern technologies, optimized for performance and user experience.</p>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">Mobile Development</h3>
+                    <p class="service-description">Native and cross-platform mobile applications that engage users and drive business results.</p>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Beautiful, intuitive interfaces designed with user-centered principles and modern design systems.</p>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">Consulting</h3>
+                    <p class="service-description">Strategic technology consulting to help you make informed decisions about your digital transformation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>My journey in technology and what drives my passion for creating exceptional digital experiences.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>With over 8 years of experience in full-stack development, I've had the privilege of working with startups, agencies, and Fortune 500 companies. My passion lies in creating elegant solutions that solve real-world problems.</p>
+                    <p>I believe in continuous learning and staying at the forefront of technology trends. Whether it's mastering new frameworks or exploring emerging technologies, I'm committed to delivering cutting-edge solutions.</p>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Frontend</h3>
+                            <ul class="skill-list">
+                                <li>React & Vue.js</li>
+                                <li>TypeScript</li>
+                                <li>Tailwind CSS</li>
+                                <li>Next.js</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Backend</h3>
+                            <ul class="skill-list">
+                                <li>Node.js & Express</li>
+                                <li>Python & Django</li>
+                                <li>RESTful APIs</li>
+                                <li>GraphQL</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's collaborate to bring your ideas to life. I'm excited to work with you on your next big project.</p>
+                <button class="btn-primary" style="margin-top: 24px;">Get In Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-contact" id="contact">
+        <div class="contact-hero">
+            <h1>Let's Work Together</h1>
+            <p>Have a project in mind? I'd love to hear about it.</p>
+        </div>
+        <div class="contact-content">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-item">
+                            <h4>Email</h4>
+                            <p><a href="mailto:hello@jasonbourne.dev">hello@jasonbourne.dev</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Location</h4>
+                            <p>San Francisco, CA</p>
+                        </div>
+                        <div class="contact-social">
+                            <div class="social-links">
+                                <a href="#" class="social-link" title="LinkedIn">in</a>
+                                <a href="#" class="social-link" title="GitHub">gh</a>
+                                <a href="#" class="social-link" title="Twitter">tw</a>
+                                <a href="#" class="social-link" title="Dribbble">dr</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label">Name <span class="required">*</span></label>
+                            <input type="text" class="form-input" name="name" required>
+                            <span class="form-error">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email <span class="required">*</span></label>
+                            <input type="email" class="form-input" name="email" required>
+                            <span class="form-error">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Subject <span class="required">*</span></label>
+                            <input type="text" class="form-input" name="subject" required>
+                            <span class="form-error">Please enter a subject</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message <span class="required">*</span></label>
+                            <textarea class="form-textarea" name="message" required></textarea>
+                            <span class="form-error">Please enter your message</span>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Send Message</button>
+                            <button type="reset" class="btn-secondary">Clear</button>
+                        </div>
+                        <div class="form-success-message" id="successMessage">Thank you! Your message has been sent successfully.</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Alex Carter. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
