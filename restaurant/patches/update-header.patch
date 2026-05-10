@@ -2,6 +2,11 @@ diff --git a/restaurant/src/index.html b/restaurant/src/index.html
 index 0000000..0000000 100644
 --- a/restaurant/src/index.html
 +++ b/restaurant/src/index.html
-@@ -56,1 +56,1 @@
+@@ -54,5 +54,5 @@
+         <section id="hero" class="hero-section">
+             <div class="container">
 -                <h1 class="fade-in-up">Experience Gastronomic Comfort</h1>
 +                <h1 class="fade-in-up">Savor Culinary Excellence</h1>
+                 <h3 class="fade-in-up delay-1">Where Every Dish Tells a Story of Genuine Hospitality</h3>
+             </div>
+         </section>

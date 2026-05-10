@@ -2,6 +2,12 @@ diff --git a/real-estate/src/index.html b/real-estate/src/index.html
 index 0000000..0000000 100644
 --- a/real-estate/src/index.html
 +++ b/real-estate/src/index.html
-@@ -43,1 +43,1 @@
+@@ -41,5 +41,5 @@
+             <div class="hero-content container">
+                 <h1 class="hero-headline">Find Your Dream Home</h1>
 -                <p class="hero-sub-headline">Discover luxury properties in the most desirable locations</p>
 +                <p class="hero-sub-headline">Explore exquisite properties in prime locations that match your lifestyle and aspirations</p>
+                 <div class="hero-buttons">
+                     <button class="hero-button primary-button">Explore Properties</button>
+                     <button class="hero-button secondary-button">Contact Us</button>
+                 </div>

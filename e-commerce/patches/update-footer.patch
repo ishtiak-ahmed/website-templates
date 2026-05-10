@@ -2,6 +2,15 @@ diff --git a/e-commerce/src/index.html b/e-commerce/src/index.html
 index 0000000..0000000 100644
 --- a/e-commerce/src/index.html
 +++ b/e-commerce/src/index.html
-@@ -249,1 +249,1 @@
+@@ -246,7 +246,7 @@
+                 <div class="logo">
+                     <img src="https://via.placeholder.com/40x40/0066FF/FFFFFF?text=G" alt="Logo">
+                     <span>Gadgets<span class="blue-text">BD</span></span>
+                 </div>
 -                <p>Your trusted destination for premium electronic gadgets in Bangladesh. Quality products, competitive prices, and excellent customer service.</p>
 +                <p>Your ultimate hub for top-tier electronic devices in Bangladesh. We deliver quality, affordability, and unparalleled customer support.</p>
+                 <div class="socials">
+                     <a href="#"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#"><i class="fab fa-instagram"></i></a>
+                     <a href="#"><i class="fab fa-youtube"></i></a>
+                 </div>

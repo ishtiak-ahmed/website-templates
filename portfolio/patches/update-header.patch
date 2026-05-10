@@ -2,6 +2,12 @@ diff --git a/portfolio/src/index.html b/portfolio/src/index.html
 index 0000000..0000000 100644
 --- a/portfolio/src/index.html
 +++ b/portfolio/src/index.html
-@@ -31,1 +31,1 @@
+@@ -28,6 +28,6 @@
+     <section class="hero" id="home">
+         <div class="hero-container">
+             <div class="hero-content">
 -                <h1>Full-Stack Developer & Digital Architect</h1>
 +                <h1>Innovative Full-Stack Developer & Tech Visionary</h1>
+                 <p>Building seamless digital experiences that solve real-world challenges. Expert in cutting-edge web technologies, intuitive design, and robust applications that accelerate business success.</p>
+             </div>
+         </div>
