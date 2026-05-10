@@ -1,0 +1,7 @@
+diff --git a/saas/src/index.html b/saas/src/index.html
+index 0000000..0000000 100644
+--- a/saas/src/index.html
++++ b/saas/src/index.html
+@@ -50,1 +50,1 @@
+-                    <p class="sub-headline">FlowSync is the invisible engine that powers high-performing teams. Remove friction, automate the mundane, and focus on what matters.</p>
++                    <p class="sub-headline">FlowSync empowers teams with intelligent automation and real-time synchronization. Eliminate bottlenecks, streamline workflows, and concentrate on strategic innovation.</p>

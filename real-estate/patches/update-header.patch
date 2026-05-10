@@ -1,0 +1,7 @@
+diff --git a/real-estate/src/index.html b/real-estate/src/index.html
+index 0000000..0000000 100644
+--- a/real-estate/src/index.html
++++ b/real-estate/src/index.html
+@@ -42,1 +42,1 @@
+-                <h1 class="hero-headline">Find Your Dream Home</h1>
++                <h1 class="hero-headline">Discover Your Perfect Sanctuary</h1>

@@ -1,0 +1,7 @@
+diff --git a/real-estate/src/index.html b/real-estate/src/index.html
+index 0000000..0000000 100644
+--- a/real-estate/src/index.html
++++ b/real-estate/src/index.html
+@@ -43,1 +43,1 @@
+-                <p class="hero-sub-headline">Discover luxury properties in the most desirable locations</p>
++                <p class="hero-sub-headline">Explore exquisite properties in prime locations that match your lifestyle and aspirations</p>

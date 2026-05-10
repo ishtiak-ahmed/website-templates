@@ -1,0 +1,7 @@
+diff --git a/saas/src/index.html b/saas/src/index.html
+index 0000000..0000000 100644
+--- a/saas/src/index.html
++++ b/saas/src/index.html
+@@ -49,1 +49,1 @@
+-                    <h1>Work in Harmony. <span class="hero-gradient">Scale with Speed.</span></h1>
++                    <h1>Achieve Seamless Collaboration. <span class="hero-gradient">Accelerate Growth.</span></h1>

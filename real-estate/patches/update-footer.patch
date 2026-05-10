@@ -1,0 +1,7 @@
+diff --git a/real-estate/src/index.html b/real-estate/src/index.html
+index 0000000..0000000 100644
+--- a/real-estate/src/index.html
++++ b/real-estate/src/index.html
+@@ -295,1 +295,1 @@
+-                <p class="footer-description">Leading luxury real estate agency with over 20 years of experience in premium property markets.</p>
++                <p class="footer-description">Premier luxury real estate firm with two decades of expertise in delivering exceptional property experiences.</p>

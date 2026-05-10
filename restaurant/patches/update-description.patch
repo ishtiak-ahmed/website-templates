@@ -1,0 +1,7 @@
+diff --git a/restaurant/src/index.html b/restaurant/src/index.html
+index 0000000..0000000 100644
+--- a/restaurant/src/index.html
++++ b/restaurant/src/index.html
+@@ -57,1 +57,1 @@
+-                <h3 class="fade-in-up delay-1">Where Every Dish Tells a Story of Genuine Hospitality</h3>
++                <h3 class="fade-in-up delay-1">Indulge in dishes crafted with passion and served with heartfelt hospitality in every bite</h3>

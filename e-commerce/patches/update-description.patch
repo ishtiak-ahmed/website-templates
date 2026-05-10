@@ -1,0 +1,7 @@
+diff --git a/e-commerce/src/index.html b/e-commerce/src/index.html
+index 0000000..0000000 100644
+--- a/e-commerce/src/index.html
++++ b/e-commerce/src/index.html
+@@ -57,1 +57,1 @@
+-            <p id="hero-subtitle">Premium electronic gadgets at unbeatable prices. Free shipping across Bangladesh.</p>
++            <p id="hero-subtitle">Explore premium electronics at unbeatable prices with nationwide free shipping. Elevate your tech experience today.</p>

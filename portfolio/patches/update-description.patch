@@ -1,0 +1,7 @@
+diff --git a/portfolio/src/index.html b/portfolio/src/index.html
+index 0000000..0000000 100644
+--- a/portfolio/src/index.html
++++ b/portfolio/src/index.html
+@@ -32,1 +32,1 @@
+-                <p>Crafting elegant solutions to complex problems. Specializing in modern web technologies, responsive design, and scalable applications that drive business growth.</p>
++                <p>Building seamless digital experiences that solve real-world challenges. Expert in cutting-edge web technologies, intuitive design, and robust applications that accelerate business success.</p>
